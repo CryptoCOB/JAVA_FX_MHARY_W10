@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectRunConfigurationManager">
+    <configuration default="false" name="Maven Run" type="MavenRunConfiguration" factoryName="Maven">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myDmgSettings" />
+        <option name="mySkipTests" value="false" />
+        <option name="myMavenHome" value="$PROJECT_DIR$/.mvn" />
+        <option name="myUserSettingsFile" />
+        <option name="myProjectFile" value="$PROJECT_DIR$/pom.xml" />
+        <option name="profiles">
+          <set />
+        </option>
+        <option name="goals">
+          <set>
+            <option value="clean" />
+            <option value="javafx:run" />
+          </set>
+        </option>
+        <option name="pomFileName" />
+        <option name="profiles" />
+        <option name="resolveModulePerSource" value="true" />
+        <option name="passParentEnvs" value="true" />
+        <option name="runnerSettings" />
+        <option name="vmOptions" />
+        <option name="envs">
+          <map />
+        </option>
+        <method v="2" />
+      </MavenSettings>
+    </configuration>
+  </component>
+</project>
+
